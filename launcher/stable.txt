@@ -1,1 +1,1 @@
-43|https://github.com/dlabana424-max/elysiumworld-assets/releases/download/launcher-43/ElysiumWorldRP-43.jar|0b1a6ff5f648b2e1fea366efea658ed9cdb96717a80f4b31aa5cc6f23d1af880|gFEPLgnrjWUzxg-bHBKTm1idFdZkpTX1D7WD50yjT3j95W6oJar4hVVKpwp7GgHDjdicXRtnwmx2dghPEKD_CQ
+45|https://github.com/dlabana424-max/elysiumworld-assets/releases/download/launcher-45/ElysiumWorldRP-45.jar|0dbc4fac78f22d88500d902f47b509020f8b2559a5568246c1c4c61200a3244b|utHlkg1GUWbqmUDixzkfWjXtGLC5FDkkd8xyCS-lrDreQ1YCfdHBqAHzbujWDPa-74N8s4L19MurR2Ki0a7XAg
